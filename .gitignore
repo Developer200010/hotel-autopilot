@@ -1,0 +1,5 @@
+.env
+logs/
+control.json
+node_modules/
+INTERVIEW_PREP.md

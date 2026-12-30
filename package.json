@@ -1,0 +1,12 @@
+{
+  "name": "hotel-autopilot",
+  "version": "1.0.0",
+  "description": "Runs a small hotel by itself through the hotel API: rooms, cleaning, repairs, guest messages and incident notices.",
+  "type": "module",
+  "scripts": {
+    "start": "node src/bot.js",
+    "cli": "node cli.js"
+  },
+  "engines": { "node": ">=18" },
+  "license": "MIT"
+}
